@@ -1,0 +1,28 @@
+{
+  "metrics": {
+    "totalSales": 532000,
+    "ordersToday": 34,
+    "lowStock": 5,
+    "customers": 1280
+  },
+  "products": [
+    { "id": 1, "name": "Café molido 500g", "sku": "CAF-500", "category": "Bebidas", "price": 15000, "stock": 12 },
+    { "id": 2, "name": "Té verde 250g", "sku": "TE-250", "category": "Bebidas", "price": 12000, "stock": 3 },
+    { "id": 3, "name": "Azúcar 1kg", "sku": "AZU-1K", "category": "Abarrotes", "price": 4500, "stock": 57 },
+    { "id": 4, "name": "Galletas Chocochip", "sku": "GAL-CHO", "category": "Snacks", "price": 7800, "stock": 8 }
+  ],
+  "orders": [
+    { "id": 1001, "date": "2025-08-15", "customer": "ACME Ltd.", "total": 120000, "status": "Paid" },
+    { "id": 1002, "date": "2025-08-15", "customer": "Juan Pérez", "total": 32000, "status": "Pending" },
+    { "id": 1003, "date": "2025-08-14", "customer": "Globant", "total": 512000, "status": "Paid" }
+  ],
+  "sales": [
+    { "month": "2025-01", "amount": 1200000 },
+    { "month": "2025-02", "amount": 980000 },
+    { "month": "2025-03", "amount": 1430000 },
+    { "month": "2025-04", "amount": 1100000 },
+    { "month": "2025-05", "amount": 1720000 },
+    { "month": "2025-06", "amount": 1600000 },
+    { "month": "2025-07", "amount": 1850000 }
+  ]
+}
