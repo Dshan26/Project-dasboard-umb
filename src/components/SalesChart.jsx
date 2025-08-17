@@ -20,7 +20,7 @@ const currency = (n) =>
   }).format(n ?? 0);
 
 const monthLabel = (isoMonth) => {
-  // "2025-07" -> "Jul"
+ 
   const [y, m] = isoMonth.split("-").map(Number);
   return new Date(y, m - 1, 1).toLocaleString("es-CO", { month: "short" });
 };
@@ -43,13 +43,13 @@ export default function SalesChart() {
       .then((rows) => {
         if (ignore) return;
         setRaw(rows || []);
-        // extraer años disponibles
+       
         const ys = Array.from(
           new Set((rows || []).map((r) => String(r.month || "").slice(0, 4)))
         ).filter(Boolean);
-        ys.sort(); // asc
+        ys.sort(); 
         setYears(ys);
-        // por defecto: el más reciente
+       
         if (ys.length && !year) setYear(ys[ys.length - 1]);
       })
       .catch((e) => !ignore && setErr(e?.message || "Error cargando ventas"))
@@ -58,7 +58,7 @@ export default function SalesChart() {
     return () => {
       ignore = true;
     };
-  }, []); // una sola carga
+  }, []); 
 
   const data = useMemo(() => {
     return raw

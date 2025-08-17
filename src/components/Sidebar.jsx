@@ -21,7 +21,7 @@ export default function Sidebar() {
 
   return (
     <nav aria-label="Navegación principal" className="sidebar__nav">
-      {/* Marca (opcional) */}
+
       <div className="sidebar__brand" aria-hidden="true">
         <div className="sidebar__logo" />
         <span className="sidebar__brandText sidebar__label">Inventario</span>
@@ -39,7 +39,7 @@ export default function Sidebar() {
                 href={it.href}
                 className={`sidebar__link ${isActive ? "is-active" : ""}`}
                 aria-current={isActive ? "page" : undefined}
-                title={it.label} // útil cuando está colapsado
+                title={it.label} 
               >
                 <span className="sidebar__icon" aria-hidden="true">
                   <Icon />

@@ -8,7 +8,6 @@ const currency = (n) =>
     maximumFractionDigits: 0,
   }).format(n ?? 0);
 
-// Hook simple para debounce
 function useDebouncedValue(value, delay = 300) {
   const [debounced, setDebounced] = useState(value);
   useEffect(() => {
@@ -33,7 +32,7 @@ export default function ProductTable() {
     setLoading(true);
     setError(null);
 
-    // json-server soporta stock_lte=10
+  
     const opts = {
       q: debounced || undefined,
       ...(lowOnly ? { stock_lte: 10 } : {}),
@@ -68,7 +67,7 @@ export default function ProductTable() {
         Productos
       </h2>
 
-      {/* Toolbar (usa clases CSS para ser responsiva) */}
+      
       <div className="card" style={{ padding: 12, marginBottom: 12 }}>
         <div className="toolbar">
           <div className="toolbar-search">
@@ -93,13 +92,12 @@ export default function ProductTable() {
             />
             <span>Stock bajo (≤ 10)</span>
           </label>
-          {/* ayuda accesible para aria-describedby */}
+         
           <span id="low-help" className="visually-hidden">
             Al activar, se muestran únicamente productos con stock menor o igual a diez unidades.
           </span>
         </div>
 
-        {/* Región viva para anunciar resultados */}
         <div
           ref={liveRef}
           role="status"
@@ -110,7 +108,7 @@ export default function ProductTable() {
         </div>
       </div>
 
-      {/* Tabla responsiva */}
+  
       <div className="card" style={{ overflowX: "auto" }}>
         <table role="table" style={{ width: "100%", borderCollapse: "collapse", minWidth: 700 }}>
           <thead>
